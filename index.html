@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Zhi-Quan (Tom) Luo — Optimization, AI &amp; Information Systems</title>
 <meta name="description" content="Zhi-Quan (Tom) Luo is Vice President (Academic) and Professor at CUHK-Shenzhen, working on optimization, artificial intelligence, signal processing, and digital communications." />
+<!-- Maintenance checklist: citation counts & h-index + "Last updated" date; member counts in members.html; funding totals; CV file link. -->
 <link rel="canonical" href="https://tomluo123.github.io/" />
 <meta property="og:title" content="Zhi-Quan (Tom) Luo" />
 <meta property="og:description" content="Optimization, artificial intelligence, signal processing, and digital communications at CUHK-Shenzhen." />
@@ -37,6 +38,7 @@
 
   * { box-sizing: border-box; }
   html { scroll-behavior: smooth; }
+  section[id] { scroll-margin-top: calc(var(--header-h, 76px) + 34px); }
   ::selection { background: var(--sel); color: var(--ink); }
 
   body {
@@ -114,9 +116,9 @@
     min-height: 44px;
     padding: 11px 0;
     font-family: var(--mono);
-    font-size: 0.72rem;
+    font-size: 0.74rem;
     font-weight: 500;
-    letter-spacing: 0.10em;
+    letter-spacing: 0.09em;
     text-transform: uppercase;
     color: var(--muted);
     white-space: nowrap;
@@ -159,10 +161,10 @@
     z-index: 1;
     display: grid;
     grid-template-columns: minmax(0, 0.92fr) minmax(0, 1.08fr);
-    gap: 52px;
+    gap: 48px;
     align-items: center;
-    padding-top: 66px;
-    padding-bottom: 62px;
+    padding-top: 58px;
+    padding-bottom: 56px;
   }
 
   .hero-copy { max-width: 520px; }
@@ -171,11 +173,11 @@
     display: inline-flex;
     align-items: center;
     gap: 12px;
-    margin: 0 0 26px;
+    margin: 0 0 24px;
     font-family: var(--mono);
-    font-size: 0.68rem;
+    font-size: 0.72rem;
     font-weight: 500;
-    letter-spacing: 0.12em;
+    letter-spacing: 0.11em;
     text-transform: uppercase;
     color: var(--accent);
   }
@@ -216,36 +218,33 @@
     text-wrap: pretty;
   }
 
-  .honors { margin-top: 26px; }
+  .honors { margin-top: 24px; }
   .honor-line {
     margin: 0;
-    max-width: 35em;
-    font-size: 0.8rem;
-    line-height: 1.8;
+    max-width: 34em;
+    font-size: 0.82rem;
+    line-height: 1.75;
     color: var(--body);
   }
-  .honor-line .sep { color: var(--accent); opacity: 0.6; padding: 0 4px; }
+  .honor-line .sep { color: var(--accent); opacity: 0.55; padding: 0 3px; }
   .award-line {
-    display: inline-flex;
-    align-items: flex-start;
-    gap: 9px;
-    margin: 14px 0 0;
-    padding: 9px 13px;
-    border: 1px solid var(--line-2);
-    background: var(--wash);
-    border-radius: 2px;
-    font-size: 0.8rem;
+    display: flex;
+    align-items: baseline;
+    gap: 8px;
+    margin: 11px 0 0;
+    font-size: 0.86rem;
+    font-weight: 500;
     line-height: 1.55;
     color: var(--ink);
   }
-  .award-line .star { color: var(--signal); font-size: 0.8rem; line-height: inherit; }
+  .award-line .star { color: var(--signal); font-size: 0.78rem; flex: none; }
 
   .hero-actions {
     display: flex;
     flex-wrap: wrap;
     align-items: center;
     gap: 12px 26px;
-    margin-top: 30px;
+    margin-top: 26px;
   }
   .btn-ink {
     display: inline-flex;
@@ -282,6 +281,28 @@
   .hero-link .arr { font-size: 0.82em; opacity: 0.6; }
   .hero-link:hover { color: var(--accent); border-color: var(--accent); }
 
+  .hero-jump {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px 22px;
+    margin: 22px 0 0;
+    font-family: var(--mono);
+    font-size: 0.72rem;
+    letter-spacing: 0.04em;
+  }
+  .hero-jump a {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    min-height: 34px;
+    padding-bottom: 2px;
+    border-bottom: 1px solid var(--line);
+    color: var(--muted);
+    transition: color 0.2s ease, border-color 0.2s ease;
+  }
+  .hero-jump a span { color: var(--accent); }
+  .hero-jump a:hover { color: var(--accent); border-color: var(--accent); }
+
   /* Figure module: the 3D landscape instrument */
   .figure {
     position: relative;
@@ -312,17 +333,17 @@
     align-items: center;
     justify-content: space-between;
     gap: 14px;
-    padding: 12px 16px;
+    padding: 11px 16px;
     font-family: var(--mono);
-    font-size: 0.65rem;
+    font-size: 0.67rem;
     font-weight: 400;
-    letter-spacing: 0.10em;
+    letter-spacing: 0.09em;
     text-transform: uppercase;
     color: var(--muted);
   }
   .figure-head { border-bottom: 1px solid var(--line); }
   .figure-head .fig-id { color: var(--accent); font-weight: 500; }
-  .figure-head .fig-fn { margin-left: auto; text-transform: none; letter-spacing: 0.03em; font-size: 0.68rem; color: var(--body); }
+  .figure-head .fig-fn { margin-left: auto; text-transform: none; letter-spacing: 0.02em; font-size: 0.68rem; color: var(--muted); }
   .figure-foot { border-top: 1px solid var(--line); text-transform: none; }
   .figure-foot .readout { color: var(--accent); font-weight: 500; letter-spacing: 0.08em; }
 
@@ -343,8 +364,8 @@
     left: 16px;
     top: 12px;
     font-family: var(--mono);
-    font-size: 0.625rem;
-    letter-spacing: 0.08em;
+    font-size: 0.64rem;
+    letter-spacing: 0.06em;
     text-transform: none;
     color: var(--muted);
     pointer-events: none;
@@ -357,8 +378,8 @@
     align-items: center;
     gap: 6px;
     font-family: var(--mono);
-    font-size: 0.625rem;
-    letter-spacing: 0.10em;
+    font-size: 0.64rem;
+    letter-spacing: 0.08em;
     text-transform: uppercase;
     color: var(--muted);
     pointer-events: none;
@@ -385,7 +406,7 @@
   }
   .sec-num {
     font-family: var(--mono);
-    font-size: 0.68rem;
+    font-size: 0.72rem;
     font-weight: 500;
     letter-spacing: 0.10em;
     color: var(--accent);
@@ -406,13 +427,9 @@
     display: grid;
     grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.35fr);
     gap: 60px;
-    align-items: start;
+    align-items: center;
   }
-  .portrait-wrap {
-    position: sticky;
-    top: 108px;
-    margin: 0;
-  }
+  .portrait-wrap { margin: 0; }
   .duo {
     position: relative;
     width: 100%;
@@ -438,16 +455,16 @@
     gap: 10px;
     margin-top: 14px;
     font-family: var(--mono);
-    font-size: 0.65rem;
+    font-size: 0.7rem;
     letter-spacing: 0.09em;
     text-transform: uppercase;
     color: var(--muted);
   }
   .portrait-wrap figcaption::before { content: ""; width: 14px; height: 1px; background: var(--accent); }
 
-  .about-copy { max-width: 68ch; }
+  .about-copy { max-width: 62ch; }
   .about-copy p {
-    margin: 0 0 1.12em;
+    margin: 0 0 1.1em;
     color: var(--body);
     font-size: 1rem;
     line-height: 1.78;
@@ -456,6 +473,7 @@
     text-wrap: pretty;
     -webkit-hyphens: auto;
     hyphens: auto;
+    overflow-wrap: break-word;
   }
   .about-copy p.lead {
     margin-bottom: 1.05em;
@@ -463,71 +481,88 @@
     font-size: 1.0625rem;
     font-weight: 500;
     line-height: 1.75;
-    text-align: justify;
-    text-justify: inter-word;
-    -webkit-hyphens: auto;
-    hyphens: auto;
     color: var(--ink);
   }
   .about-copy p.lead + p.lead {
+    margin-bottom: 0;
     font-size: 1rem;
     font-weight: 400;
     line-height: 1.78;
+    color: var(--body);
+  }
+  .about-more {
+    max-width: 82ch;
+    margin-top: 40px;
+    padding-top: 30px;
+    border-top: 1px solid var(--line);
+  }
+  .about-more p {
+    margin: 0 0 1.15em;
+    font-size: 0.98rem;
+    line-height: 1.8;
+    color: var(--body);
     text-align: justify;
+    text-justify: inter-word;
+    text-wrap: pretty;
     -webkit-hyphens: auto;
     hyphens: auto;
-    color: var(--body);
+    overflow-wrap: break-word;
   }
-  .about-copy p:last-child { margin-bottom: 0; }
+  .about-more p:last-child { margin-bottom: 0; }
 
-  /* Recruiting band */
-  .recruit-band {
-    position: relative;
+  /* Recruiting: its own section so it reads as a standing invitation */
+  .section-recruit { background: var(--paper-2); }
+  .recruit-grid {
     display: grid;
     grid-template-columns: minmax(0, 1fr) auto;
+    gap: 56px;
     align-items: center;
-    gap: 40px;
-    margin-top: 54px;
-    padding: 30px 36px 30px 32px;
-    border: 1px solid var(--line);
-    border-left: 2px solid var(--accent);
-    background: var(--wash);
-    border-radius: 0 2px 2px 0;
   }
-  .recruit-label {
-    display: block;
-    margin-bottom: 9px;
-    font-family: var(--mono);
-    font-size: 0.68rem;
-    font-weight: 500;
-    letter-spacing: 0.11em;
-    text-transform: uppercase;
-    color: var(--accent);
-  }
-  .recruit-copy p {
-    margin: 0;
-    max-width: 760px;
-    font-size: 0.94rem;
+  .recruit-lead {
+    margin: 0 0 16px;
+    max-width: 21em;
+    font-family: var(--serif);
+    font-size: 1.68rem;
     font-weight: 400;
-    line-height: 1.72;
-    color: var(--body);
-    text-align: left;
+    line-height: 1.36;
+    letter-spacing: -0.012em;
+    color: var(--ink);
     text-wrap: pretty;
   }
-  .recruit-copy strong { color: var(--ink); font-weight: 600; }
-  .recruit-band .btn-ink { flex: none; white-space: nowrap; }
+  .recruit-detail {
+    margin: 0;
+    max-width: 44em;
+    font-size: 0.95rem;
+    line-height: 1.76;
+    color: var(--body);
+    text-wrap: pretty;
+  }
+  .recruit-actions {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+  }
+  .recruit-note {
+    margin: 0;
+    font-family: var(--mono);
+    font-size: 0.72rem;
+    line-height: 1.6;
+    color: var(--muted);
+  }
 
   /* Education & Career ledger */
   .cv-block + .cv-block { margin-top: 44px; }
   .block-label {
-    margin: 0 0 15px;
+    margin: 0 0 14px;
     font-family: var(--mono);
-    font-size: 0.65rem;
+    font-size: 0.72rem;
     font-weight: 500;
-    letter-spacing: 0.11em;
+    letter-spacing: 0.1em;
     text-transform: uppercase;
     color: var(--muted);
   }
+  .cv-block.is-current .block-label { color: var(--accent); }
   .ledger { border-top: 1px solid var(--line-2); }
   .ledger-row {
     display: grid;
@@ -539,7 +574,7 @@
   .ledger-row .year {
     padding-top: 3px;
     font-family: var(--mono);
-    font-size: 0.72rem;
+    font-size: 0.76rem;
     line-height: 1.6;
     letter-spacing: 0.02em;
     color: var(--accent);
@@ -566,8 +601,16 @@
     border-top: 1px solid var(--line-2);
     border-bottom: 1px solid var(--line-2);
   }
-  .fund-col { padding: 28px 32px 28px 0; }
+  .fund-col { padding: 26px 32px 28px 0; }
   .fund-col + .fund-col { border-left: 1px solid var(--line); padding-left: 32px; }
+  .fund-index {
+    margin: 0 0 14px;
+    font-family: var(--mono);
+    font-size: 0.72rem;
+    font-weight: 500;
+    letter-spacing: 0.08em;
+    color: var(--accent);
+  }
   .fund-amount {
     font-size: clamp(1.8rem, 2.6vw, 2.2rem);
     font-weight: 600;
@@ -578,19 +621,18 @@
   }
   .fund-amount .plus { color: var(--signal); font-size: 0.72em; margin-left: 1px; }
   .fund-desc {
-    margin: 11px 0 0;
-    max-width: 15em;
-    font-size: 0.82rem;
-    line-height: 1.62;
+    margin: 8px 0 0;
+    max-width: 16em;
+    font-size: 0.88rem;
+    line-height: 1.6;
     color: var(--body);
   }
   .fund-period {
     margin: 16px 0 0;
     font-family: var(--mono);
-    font-size: 0.65rem;
-    letter-spacing: 0.06em;
-    text-transform: uppercase;
-    line-height: 1.7;
+    font-size: 0.72rem;
+    letter-spacing: 0.04em;
+    line-height: 1.65;
     color: var(--muted);
   }
 
@@ -618,9 +660,9 @@
   .footer-heading {
     margin: 0 0 14px;
     font-family: var(--mono);
-    font-size: 0.65rem;
+    font-size: 0.72rem;
     font-weight: 500;
-    letter-spacing: 0.11em;
+    letter-spacing: 0.1em;
     text-transform: uppercase;
     color: var(--accent);
   }
@@ -640,7 +682,7 @@
     padding: 18px 0 24px;
     border-top: 1px solid var(--line-2);
     font-family: var(--mono);
-    font-size: 0.65rem;
+    font-size: 0.72rem;
     letter-spacing: 0.06em;
     text-transform: uppercase;
     color: var(--muted);
@@ -658,6 +700,7 @@
   .hero-copy > *:nth-child(4) { animation-delay: 0.29s; }
   .hero-copy > *:nth-child(5) { animation-delay: 0.37s; }
   .hero-copy > *:nth-child(6) { animation-delay: 0.45s; }
+  .hero-copy > *:nth-child(7) { animation-delay: 0.53s; }
   .figure { animation: rise 1s 0.25s cubic-bezier(0.22, 0.65, 0.25, 1) both; }
 
   .reveal { opacity: 1; transform: none; }
@@ -670,56 +713,74 @@
 
   /* ============ Responsive ============ */
   @media (max-width: 1100px) {
+    .nav-shell::before,
     .nav-shell::after {
       content: "";
       position: absolute;
       top: 0;
-      right: 0;
       bottom: 0;
-      width: 30px;
       pointer-events: none;
+      opacity: 0;
+      transition: opacity 0.18s ease;
+    }
+    .nav-shell::before {
+      left: 0;
+      width: 26px;
+      background: linear-gradient(90deg, rgba(255, 255, 255, 0.96), rgba(255, 255, 255, 0));
+    }
+    .nav-shell::after {
+      right: 0;
+      width: 34px;
       background: linear-gradient(90deg, rgba(255, 255, 255, 0), rgba(255, 255, 255, 0.96));
     }
+    .nav-shell.is-scrollable::after { opacity: 1; }
+    .nav-shell.is-scrollable.is-scrolled::before { opacity: 1; }
+    .nav-shell.is-scrollable.is-end::after { opacity: 0; }
     .site-nav { gap: 20px; padding-right: 24px; }
-    .site-nav a { font-size: 0.68rem; letter-spacing: 0.08em; }
+    .site-nav a { font-size: 0.7rem; letter-spacing: 0.07em; }
   }
   @media (max-width: 1020px) {
-    .hero-grid { grid-template-columns: 1fr; gap: 46px; padding-top: 52px; padding-bottom: 54px; }
+    .hero-grid { grid-template-columns: 1fr; gap: 42px; padding-top: 46px; padding-bottom: 48px; }
     .hero-copy { max-width: 640px; }
     .figure { max-width: 640px; }
     .about-grid { grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr); gap: 42px; }
-    .recruit-band { grid-template-columns: 1fr; gap: 24px; padding: 28px 30px; }
-    .recruit-band .btn-ink { justify-self: start; }
+    .recruit-grid { grid-template-columns: 1fr; gap: 28px; }
+    .recruit-actions { flex-direction: row; align-items: center; flex-wrap: wrap; gap: 12px 24px; }
+    .recruit-lead { max-width: 26em; }
     .footer-top { grid-template-columns: 1fr 1fr; gap: 36px; }
     .footer-col:last-child { grid-column: 1 / -1; }
   }
 
   @media (max-width: 680px) {
     .wrap { padding: 0 20px; }
+    .hero-actions { gap: 8px 22px; margin-top: 22px; }
+    .hero-actions .btn-ink { flex: 1 0 100%; }
+    .hero-jump { margin-top: 18px; gap: 2px 18px; }
     .nav-wrap { flex-direction: column; align-items: flex-start; gap: 0; min-height: 0; }
     .brand { padding: 14px 0 2px; }
     .nav-shell { width: 100%; }
     .site-nav { width: 100%; max-width: 100%; gap: 18px; }
-    .site-nav a { min-height: 44px; padding: 10px 0; font-size: 0.69rem; }
+    .site-nav a { min-height: 44px; padding: 10px 0; font-size: 0.71rem; }
     .site-nav a.current::after { bottom: 5px; }
 
-    .hero-grid { gap: 36px; padding-top: 40px; padding-bottom: 44px; }
+    .hero-grid { gap: 34px; padding-top: 36px; padding-bottom: 40px; }
     .hero h1 { font-size: clamp(2.55rem, 12vw, 2.95rem); }
     .hero-role { font-size: 1.12rem; margin-top: 17px; }
     .hero-focus { font-size: 0.94rem; }
-    .figure-head, .figure-foot { flex-wrap: wrap; row-gap: 5px; padding: 11px 12px; font-size: 0.625rem; }
-    .figure-head .fig-fn { font-size: 0.65rem; }
+    .figure-head, .figure-foot { flex-wrap: wrap; row-gap: 5px; padding: 11px 12px; font-size: 0.68rem; }
+    .figure-head .fig-fn { font-size: 0.7rem; }
     .figure-stage { aspect-ratio: 1 / 0.56; }
 
-    .section { padding: 54px 0; }
+    .section { padding: 52px 0; }
     .sec-head { margin-bottom: 28px; gap: 12px; }
     .sec-head h2 { font-size: 1.42rem; }
-    .about-grid { grid-template-columns: 1fr; gap: 32px; }
+    .about-grid { grid-template-columns: 1fr; gap: 30px; align-items: start; }
     .portrait-wrap { position: static; max-width: none; }
-    .about-copy p { text-align: left; hyphens: none; }
-    .about-copy p.lead { font-size: 1.0625rem; text-align: left; -webkit-hyphens: none; hyphens: none; }
-    .recruit-band { margin-top: 40px; padding: 26px 24px; }
-    .recruit-copy p { text-align: left; hyphens: none; }
+    .about-copy p { text-align: justify; -webkit-hyphens: auto; hyphens: auto; }
+    .about-copy p.lead { font-size: 1.0625rem; text-align: justify; -webkit-hyphens: auto; hyphens: auto; }
+    .about-more { margin-top: 28px; padding-top: 22px; }
+    .recruit-lead { font-size: 1.42rem; margin-bottom: 14px; }
+    .recruit-detail { font-size: 0.94rem; }
 
     .ledger-row { grid-template-columns: 1fr; gap: 2px; padding: 15px 0; }
     .ledger-row .year { padding-top: 0; }
@@ -739,9 +800,9 @@
   }
 
   @media print {
-    .site-header, .skip-link, .hero-actions, .recruit-band .btn-ink, .stage-live { display: none !important; }
+    .site-header, .skip-link, .hero-actions, .recruit-actions, .stage-live { display: none !important; }
     body { background: #fff; color: #000; font-size: 11pt; }
-    .hero, .site-footer { background: #fff; }
+    .hero, .site-footer, .section-recruit { background: #fff; }
     .hero-grid, .about-grid { grid-template-columns: 1fr; }
     .figure { box-shadow: none; break-inside: avoid; }
     .section { padding: 28px 0; break-inside: avoid; }
@@ -770,6 +831,7 @@
 </header>
 
 <!-- ============ Hero ============ -->
+<main id="main">
 <section class="hero">
   <div class="wrap hero-grid">
     <div class="hero-copy">
@@ -782,7 +844,7 @@
         <p class="honor-line">
           IEEE Fellow <span class="sep">·</span> SIAM Fellow <span class="sep">·</span> Fellow of the Royal Society of Canada <span class="sep">·</span> Foreign Member of the Chinese Academy of Engineering
         </p>
-        <p class="award-line"><span class="star">✦</span> 2026 IEEE SPS Claude Shannon–Harry Nyquist Technical Achievement Award</p>
+        <p class="award-line"><span class="star">✦</span> 2026 IEEE SPS Claude Shannon-Harry Nyquist Technical Achievement Award</p>
       </div>
 
       <div class="hero-actions">
@@ -790,6 +852,11 @@
         <a class="hero-link" href="https://scholar.google.com/citations?user=dW3gcXoAAAAJ&amp;hl=en">Google Scholar <span class="arr">↗</span></a>
         <a class="hero-link" href="mailto:luozq@cuhk.edu.cn">Email <span class="arr">↗</span></a>
       </div>
+
+      <p class="hero-jump">
+        <a href="members.html">Meet the group <span aria-hidden="true">→</span></a>
+        <a href="publications.html">Recent publications <span aria-hidden="true">→</span></a>
+      </p>
     </div>
 
     <figure class="figure" aria-labelledby="fig-title" aria-describedby="fig-desc">
@@ -812,8 +879,6 @@
   </div>
 </section>
 
-<main id="main">
-
   <!-- ============ About ============ -->
   <section class="section reveal" id="about">
     <div class="wrap">
@@ -833,20 +898,37 @@
 
         <div class="about-copy">
           <p class="lead">Zhi-Quan (Tom) Luo is Vice President (Academic) and Professor at The Chinese University of Hong Kong, Shenzhen (CUHK-Shenzhen), Executive Dean of the Shenzhen Loop Area Institute, and Director of the Shenzhen Research Institute of Big Data (SRIBD). He is a Fellow of the IEEE, the Society for Industrial and Applied Mathematics (SIAM), and the Royal Society of Canada, as well as a Foreign Member of the Chinese Academy of Engineering.</p>
-          <p class="lead">His distinguished contributions have been recognized through numerous prestigious honors, including the Farkas Prize in Optimization (2010), the Paul Y. Tseng Memorial Lectureship (2018), the Wang Xuan Applied Mathematics Prize (2022), the Hua Prize (2025), and the 2026 IEEE Signal Processing Society Claude Shannon–Harry Nyquist Technical Achievement Award.</p>
-          <p>Professor Luo's research focuses on the algorithmic and computational complexity aspects of optimization, artificial intelligence, signal processing, and digital communications, with growing emphasis on data-driven modeling, machine learning, and large-scale analytics. His work bridges fundamental mathematical theory and practical applications, advancing state-of-the-art methods and technologies in artificial intelligence and information and communication systems.</p>
-          <p>Professor Luo has supervised and graduated dozens of Ph.D. students who have gone on to pursue academic careers at leading universities, including the University of Southern California (USC), the University of Illinois Urbana-Champaign (UIUC), the University of Wisconsin–Madison, and the University of Minnesota, as well as research and leadership positions at major technology companies such as Google, Meta, ByteDance, Huawei, LinkedIn, and SpaceX. His graduates have established successful careers across academia and industry, reflecting the strong research training and mentorship provided by his group.</p>
-          <p>Current members of Professor Luo's research group have also gained valuable industry experience through internships and employment opportunities at leading technology companies, including ByteDance, Alibaba, Kimi, DeepSeek, Huawei, Tencent, SpaceX, and Google DeepMind. Some have also gone on to establish their own technology startups in Shenzhen.</p>
+          <p class="lead">His distinguished contributions have been recognized through numerous prestigious honors, including the Farkas Prize in Optimization (2010), the Paul Y. Tseng Memorial Lectureship (2018), the Wang Xuan Applied Mathematics Prize (2022), the Hua Prize (2025), and the 2026 IEEE Signal Processing Society Claude Shannon-Harry Nyquist Technical Achievement Award.</p>
         </div>
       </div>
 
-      <aside class="recruit-band">
+      <div class="about-more">
+        <p>Professor Luo's research focuses on the algorithmic and computational complexity aspects of optimization, artificial intelligence, signal processing, and digital communications, with growing emphasis on data-driven modeling, machine learning, and large-scale analytics. His work bridges fundamental mathematical theory and practical applications, advancing state-of-the-art methods and technologies in artificial intelligence and information and communication systems.</p>
+        <p>Professor Luo has supervised and graduated dozens of Ph.D. students who have gone on to pursue academic careers at leading universities, including the University of Southern California (USC), the University of Illinois Urbana-Champaign (UIUC), the University of Wisconsin–Madison, and the University of Minnesota, as well as research and leadership positions at major technology companies such as Google, Meta, ByteDance, Huawei, LinkedIn, and SpaceX. His graduates have established successful careers across academia and industry, reflecting the strong research training and mentorship provided by his group.</p>
+        <p>Current members of Professor Luo's research group have also gained valuable industry experience through internships and employment opportunities at leading technology companies, including ByteDance, Alibaba, Kimi, DeepSeek, Huawei, Tencent, SpaceX, and Google DeepMind. Some have also gone on to establish their own technology startups in Shenzhen.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ============ Recruiting ============ -->
+  <section class="section section-recruit reveal" id="recruiting" aria-labelledby="recruiting-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-num">02</span>
+        <h2 id="recruiting-title">Recruiting</h2>
+        <span class="sec-rule"></span>
+      </div>
+      <div class="recruit-grid">
         <div class="recruit-copy">
-          <span class="recruit-label">Recruiting</span>
-          <p><strong>Professor Luo is always seeking motivated students and postdocs with strong analytical and computer skills who are interested in artificial intelligence, optimization, and wireless communications.</strong> If you'd like to join his research group, please send your CV and a brief description of your research interests to his assistant, Yiyao Li (email: yiyaoli at cuhk dot edu dot cn).</p>
+          <p class="recruit-lead">Professor Luo is always seeking motivated students and postdocs with strong analytical and computer skills who are interested in artificial intelligence, optimization, and wireless communications.</p>
+          <p class="recruit-detail">If you'd like to join his research group, please send your CV and a brief description of your research interests to his assistant, Yiyao Li (email: yiyaoli at cuhk dot edu dot cn).</p>
         </div>
-        <a class="btn-ink" href="mailto:yiyaoli@cuhk.edu.cn">Email CV to Yiyao Li <span class="arr">↗</span></a>
-      </aside>
+        <div class="recruit-actions">
+          <a class="btn-ink" href="mailto:yiyaoli@cuhk.edu.cn">Email CV to Yiyao Li <span class="arr">↗</span></a>
+          <p class="recruit-note">Students &amp; postdocs · AI, optimization, wireless</p>
+        </div>
+      </div>
     </div>
   </section>
 
@@ -854,7 +936,7 @@
   <section class="section reveal" id="career">
     <div class="wrap">
       <div class="sec-head">
-        <span class="sec-num">02</span>
+        <span class="sec-num">03</span>
         <h2>Education &amp; Career</h2>
         <span class="sec-rule"></span>
       </div>
@@ -879,23 +961,9 @@
         </div>
       </div>
 
-      <div class="cv-block">
-        <p class="block-label">Career</p>
+      <div class="cv-block is-current">
+        <p class="block-label">Current appointments</p>
         <div class="ledger">
-          <div class="ledger-row">
-            <span class="year">1989 – 2003</span>
-            <div>
-              <div class="role">Assistant / Associate / Full Professor / Canada Research Chair (Tier 1)</div>
-              <div class="org">Department of ECE, McMaster University, Hamilton, Canada</div>
-            </div>
-          </div>
-          <div class="ledger-row">
-            <span class="year">2003 – 2014</span>
-            <div>
-              <div class="role">ADC Chair Professor</div>
-              <div class="org">Department of ECE, University of Minnesota, Minneapolis, USA</div>
-            </div>
-          </div>
           <div class="ledger-row">
             <span class="year">2014 –</span>
             <div>
@@ -919,6 +987,26 @@
           </div>
         </div>
       </div>
+
+      <div class="cv-block">
+        <p class="block-label">Earlier positions</p>
+        <div class="ledger">
+          <div class="ledger-row">
+            <span class="year">1989 – 2003</span>
+            <div>
+              <div class="role">Assistant / Associate / Full Professor / Canada Research Chair (Tier 1)</div>
+              <div class="org">Department of ECE, McMaster University, Hamilton, Canada</div>
+            </div>
+          </div>
+          <div class="ledger-row">
+            <span class="year">2003 – 2014</span>
+            <div>
+              <div class="role">ADC Chair Professor</div>
+              <div class="org">Department of ECE, University of Minnesota, Minneapolis, USA</div>
+            </div>
+          </div>
+        </div>
+      </div>
     </div>
   </section>
 
@@ -926,25 +1014,28 @@
   <section class="section reveal" id="funding">
     <div class="wrap">
       <div class="sec-head">
-        <span class="sec-num">03</span>
+        <span class="sec-num">04</span>
         <h2>Research Funding</h2>
         <span class="sec-rule"></span>
       </div>
 
       <div class="funding-grid">
         <div class="fund-col">
+          <p class="fund-index">01</p>
           <div class="fund-amount">CAD $500K<span class="plus">+</span></div>
-          <p class="fund-desc">Over CAD $500,000 in research funding</p>
+          <p class="fund-desc">in research funding</p>
           <p class="fund-period">1989–2003 · McMaster University</p>
         </div>
         <div class="fund-col">
+          <p class="fund-index">02</p>
           <div class="fund-amount">USD $6.5M<span class="plus">+</span></div>
-          <p class="fund-desc">Over USD $6.5 million in research funding</p>
+          <p class="fund-desc">in research funding</p>
           <p class="fund-period">2003–2014 · University of Minnesota</p>
         </div>
         <div class="fund-col">
+          <p class="fund-index">03</p>
           <div class="fund-amount">USD $100M<span class="plus">+</span></div>
-          <p class="fund-desc">Over USD $100 million since 2014</p>
+          <p class="fund-desc">in research funding since 2014</p>
           <p class="fund-period">2014– · CUHK-Shenzhen</p>
         </div>
       </div>
@@ -985,6 +1076,57 @@
     </div>
   </div>
 </footer>
+
+<script>
+(function () {
+  // Keep anchor offsets in sync with the real height of the sticky header.
+  var header = document.querySelector('.site-header');
+  if (!header) return;
+  function setHeaderHeight() {
+    document.documentElement.style.setProperty('--header-h', header.offsetHeight + 'px');
+  }
+  setHeaderHeight();
+  window.addEventListener('resize', setHeaderHeight);
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(setHeaderHeight);
+})();
+</script>
+<script>
+(function () {
+  // Narrow screens scroll the primary nav horizontally: bring the current tab
+  // into view, and only show edge fades when there is actually hidden content.
+  var nav = document.querySelector('.site-nav');
+  if (!nav) return;
+  var shell = nav.parentElement;
+  var cur = nav.querySelector('[aria-current="page"]');
+  function update() {
+    var max = nav.scrollWidth - nav.clientWidth;
+    var scrollable = max > 1;
+    if (!shell) return;
+    shell.classList.toggle('is-scrollable', scrollable);
+    shell.classList.toggle('is-scrolled', scrollable && nav.scrollLeft > 2);
+    shell.classList.toggle('is-end', scrollable && nav.scrollLeft >= max - 2);
+  }
+  function showCurrent() {
+    var max = nav.scrollWidth - nav.clientWidth;
+    if (cur && max > 1) {
+      var nr = nav.getBoundingClientRect();
+      var cr = cur.getBoundingClientRect();
+      // Put the current tab at the left edge (or as close as the scroll range
+      // allows), so no word is ever sliced in half at the start of the rail.
+      var target = nav.scrollLeft + (cr.left - nr.left) - 2;
+      if (target < 0) target = 0;
+      if (target > max) target = max;
+      nav.scrollLeft = target;
+    }
+    update();
+  }
+  nav.addEventListener('scroll', update, { passive: true });
+  showCurrent();
+  window.addEventListener('load', showCurrent);
+  window.addEventListener('resize', showCurrent);
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(showCurrent);
+})();
+</script>
 
 <script>
 (function () {
